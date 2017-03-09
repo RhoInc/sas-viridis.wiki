@@ -25,7 +25,7 @@ proc sgplot;
 run;
 ```
 
-![viridis sgplot](https://github.com/RhoInc/sas-viridis/blob/master/img/viridis.png)
+![viridis sgplot](../img/viridis.png)
 
 # Color Response Data
 
@@ -43,6 +43,6 @@ proc sgplot data=plotdata;
 run;
 ```
 
-![plasma sgplot](https://github.com/RhoInc/sas-viridis/blob/master/img/ramp.png)
+![plasma sgplot](../img/ramp.png)
 
 **Pretty**, oh so pretty!
