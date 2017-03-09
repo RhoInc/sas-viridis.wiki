@@ -1,6 +1,6 @@
 # Macro Basics
 
-The simplest application of the `%viridis()` macro requires only one parameter: `n=`. 
+The simplest application of the `%viridis()` macro requires only one parameter: `n=`.
 
 ```
 %viridis(n=4)
@@ -25,7 +25,7 @@ proc sgplot;
 run;
 ```
 
-![viridis sgplot](https://github.com/RhoInc/sas-viridis/blob/master/img/viridis.png)
+![viridis sgplot](img/viridis.png)
 
 # Color Response Data
 
