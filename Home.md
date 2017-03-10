@@ -25,7 +25,7 @@ proc sgplot;
 run;
 ```
 
-![viridis sgplot](https://github.com/RhoInc/sas-viridis/blob/master/img/viridis.png)
+![viridis sgplot](../img/viridis.png)
 
 # Color Response Data
 
