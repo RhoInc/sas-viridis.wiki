@@ -14,7 +14,7 @@ viridis4 = cx440154 cx30688E cx35B779 cxFEE724
 
 # Grouped Data
 
-If you're using SAS v9.2 you'll use `&viridis4` in the `colors=` parameter of the `%modstyle()` macro. If you're using SAS v9.3 or higher you can use `&viridis4` in the `datacontrastcolors=` argument of the `styleattrs` statement.
+If you're using SAS v9.4 you can use `&viridis4` in the `datacontrastcolors=` argument of the `styleattrs` statement. 
 
 ```
 %viridis(n=4);
@@ -27,6 +27,8 @@ run;
 
 ![viridis sgplot](https://github.com/RhoInc/sas-viridis/blob/master/img/viridis.png)
 
+If you're using an earlier version of SAS you can use `&viridis4` in the `colors=` parameter of the `%modstyle()` macro. There's also a dataset that contains the resulting colors, which you could use to build a discrete attribute map. 
+
 # Color Response Data
 
 The macro can also be used for color response plots. For instance, with the `colormodel=` argument on the `heatmap` statement.
@@ -35,14 +37,18 @@ The macro can also be used for color response plots. For instance, with the `col
 %viridis
    (n=256
    ,palette=plasma
-   ,result=myramp
+   ,result=mycolormodel
    );
 
 proc sgplot data=plotdata;
-   heatmap x=x y=y / colormodel=(&myramp);
+   heatmap x=x y=y / colormodel=(&mycolormodel);
 run;
 ```
 
 ![plasma sgplot](https://github.com/RhoInc/sas-viridis/blob/master/img/ramp.png)
 
 **Pretty**, oh so pretty!
+
+# Other Macro Options
+
+The macro has other options such as `reverse` and `greyscale`. Check out the macro header for more details.
