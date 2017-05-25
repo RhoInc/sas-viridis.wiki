@@ -27,7 +27,7 @@ run;
 
 ![viridis sgplot](https://github.com/RhoInc/sas-viridis/blob/master/img/viridis.png)
 
-If you're using an earlier version of SAS you can use `&viridis4` in the `colors=` parameter of the `%modstyle()` macro. There's also a dataset that contains the resulting colors, which you could use to build a discrete attribute map. 
+If you're using an earlier version of SAS you can use `&viridis4` in the `colors=` parameter of the `%modstyle()` macro. There's also a one-record-per-color dataset (`work.palette`) that is generated. You could use this to build a discrete attribute map. 
 
 # Color Response Data
 
